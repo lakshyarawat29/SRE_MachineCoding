@@ -1,0 +1,41 @@
+2025-10-29 00:41:16,168 [INFO] Server is Listening on 127.0.0.1:9999
+2025-10-29 00:41:52,003 [INFO] Message from Client is: lakshya
+2025-10-29 00:42:23,201 [WARNING] Client 127.0.0.1:53047 Disconnected
+2025-10-29 00:42:26,322 [INFO] Message from Client is: laks
+2025-10-29 00:42:27,931 [INFO] Message from Client is: sasa
+2025-10-29 00:42:30,363 [INFO] Message from Client is: saaa
+2025-10-29 00:42:38,870 [WARNING] Client 127.0.0.1:53060 Disconnected
+2025-10-29 00:43:12,038 [INFO] Message from Client is: 78
+2025-10-29 00:45:53,527 [WARNING] Client 127.0.0.1:53076 Disconnected
+2025-10-29 00:45:59,174 [INFO] Message from Client is: 32
+2025-10-29 00:45:59,773 [WARNING] Client 127.0.0.1:53159 Disconnected
+2025-10-29 00:46:05,408 [INFO] Message from Client is: 211
+2025-10-29 00:47:01,747 [WARNING] Client 127.0.0.1:53160 Disconnected
+2025-10-29 00:47:05,295 [INFO] Message from Client is: 32
+2025-10-29 00:47:06,703 [INFO] Message from Client is: 12
+2025-10-29 00:47:07,785 [INFO] Message from Client is: 333
+2025-10-29 00:47:08,819 [INFO] Message from Client is: 1111
+2025-10-29 00:48:35,365 [INFO] Server is Listening on 127.0.0.1:9999
+2025-10-29 00:50:55,522 [INFO] Server is Listening on 127.0.0.1:9999
+2025-10-29 00:51:15,984 [INFO] Message from Client is: lakshya
+2025-10-29 00:51:22,304 [INFO] Message from Client is: hello server
+2025-10-29 00:52:08,261 [INFO] Message from Client is: hello client 2
+2025-10-29 00:52:12,246 [INFO] Message from Client is: dsdsd
+2025-10-29 00:52:15,121 [INFO] Message from Client is: sdmskdns
+2025-10-29 00:52:27,794 [WARNING] Client 127.0.0.1:53322 Disconnected
+2025-10-29 01:23:29,148 [INFO] Server is Listening on 127.0.0.1:9999
+2025-10-29 01:23:48,747 [INFO] Created new group: 1
+2025-10-29 01:23:48,749 [INFO] Client 127.0.0.1:54074 joined group 1
+2025-10-29 01:23:58,506 [INFO] [1] 127.0.0.1:54074 says: hello group members this is Lakshya
+2025-10-29 01:24:07,693 [INFO] Client 127.0.0.1:54076 joined group 1
+2025-10-29 01:24:18,489 [INFO] [1] 127.0.0.1:54076 says: hello lakshya
+2025-10-29 01:25:09,792 [INFO] Client 127.0.0.1:54100 joined group 1
+2025-10-29 01:25:23,831 [INFO] [1] 127.0.0.1:54074 says: hello everyone
+2025-10-29 01:25:43,051 [INFO] [1] 127.0.0.1:54074 says: hello you
+2025-10-29 19:17:07,769 [INFO] Server is Connected with 127.0.0.1:9999
+2025-10-29 19:18:55,615 [WARNING] Invalid header from ('127.0.0.1', 50873): { printf "UPLOAD test.txt $(stat -c%s test.txt)\n"; cat test.txt }
+2025-10-29 19:19:21,379 [WARNING] Invalid header from ('127.0.0.1', 50890): UPLOAD test.txt
+2025-10-29 19:21:48,992 [WARNING] Invalid header from ('127.0.0.1', 50915): UPLOAD test.txt 66
+hello lakshya is here and we are prepapring for media.net SRE test
+2025-10-29 19:25:05,761 [WARNING] Invalid header from ('127.0.0.1', 50978): UPLOAD test.txt 66
+hello lakshya is here and we are prepapring for media.net SRE test

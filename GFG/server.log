@@ -1,0 +1,26 @@
+2025-10-29 11:11:04,823 [INFO] Server is conected on 127.0.0.1:9999
+2025-10-29 11:11:30,090 [INFO] New Chat Group is created with gID: b'1'
+2025-10-29 11:11:30,092 [INFO] Client 127.0.0.1:60501 joined group b'1'
+2025-10-29 11:11:40,846 [INFO] [b'1'] 127.0.0.1:60501 says: Lakshya this side
+2025-10-29 11:17:23,153 [INFO] [b'1'] 127.0.0.1:60501 says: eeewew
+2025-10-29 11:19:26,640 [INFO] Client 127.0.0.1:60510 joined group b'1'
+2025-10-29 11:19:26,652 [INFO] [b'1'] 127.0.0.1:60510 says: Hello Utkarsh this side
+efrrr
+2025-10-29 11:19:26,656 [ERROR] Connection Failed with 127.0.0.1:60510:[Errno 54] Connection reset by peer
+2025-10-29 11:19:38,259 [INFO] Server is conected on 127.0.0.1:9999
+2025-10-29 11:19:43,382 [INFO] New Chat Group is created with gID: 1
+2025-10-29 11:19:43,382 [INFO] Client 127.0.0.1:60693 joined group 1
+2025-10-29 11:19:53,012 [INFO] Client 127.0.0.1:60695 joined group 1
+2025-10-29 11:22:24,882 [INFO] Server is conected on 127.0.0.1:9999
+2025-10-29 11:22:50,751 [INFO] New Chat Group is created with gID: 1
+2025-10-29 11:22:50,753 [INFO] Client 127.0.0.1:60753 joined group 1
+2025-10-29 11:22:56,368 [INFO] [1] 127.0.0.1:60753 says: Hello Lakshya This side
+2025-10-29 11:23:17,809 [INFO] Client 127.0.0.1:60763 joined group 1
+2025-10-29 11:23:30,115 [INFO] [1] 127.0.0.1:60763 says: Hi this is Srijan
+2025-10-29 11:23:56,485 [INFO] [1] 127.0.0.1:60763 says: how are you
+2025-10-29 11:24:08,026 [INFO] Server is conected on 127.0.0.1:9999
+2025-10-29 11:24:12,210 [INFO] New Chat Group is created with gID: 1
+2025-10-29 11:24:12,210 [INFO] Client 127.0.0.1:60778 joined group 1
+2025-10-29 11:24:17,316 [INFO] [1] 127.0.0.1:60778 says: hello Lakshya
+2025-10-29 11:24:22,796 [INFO] Client 127.0.0.1:60779 joined group 1
+2025-10-29 11:24:26,534 [INFO] [1] 127.0.0.1:60779 says: Hi this is srijan

@@ -1,0 +1,5 @@
+2025-10-30 08:10:45,412 [INFO] Server is connected 127.0.0.1:9999 ...
+2025-10-30 08:11:07,703 [INFO] Message Echoed to Client 127.0.0.1:49692
+2025-10-30 08:11:41,849 [INFO] Message Echoed to Client 127.0.0.1:49698
+2025-10-30 08:11:48,108 [ERROR] Error Occured while echoing :: [Errno 54] Connection reset by peer
+2025-10-30 08:11:50,430 [ERROR] Error Occured while echoing :: [Errno 54] Connection reset by peer

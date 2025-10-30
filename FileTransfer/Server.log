@@ -1,0 +1,10 @@
+2025-10-29 11:58:19,093 [INFO] File Tansfer Server is CONNECTED->127.0.0.1:9999 
+2025-10-29 11:58:47,082 [INFO] Message sent to client:127.0.0.1:61538
+2025-10-30 08:25:20,680 [INFO] Server is Connected with 127.0.0.1:9999
+2025-10-30 08:26:11,100 [INFO] Recieving the File: test.txt from the client: 127.0.0.1
+2025-10-30 08:26:11,102 [ERROR] Error Handling client('127.0.0.1', 49949):'<' not supported between instances of 'int' and 'str'
+2025-10-30 08:27:08,780 [INFO] Recieving the File: test.txt from the client: 127.0.0.1
+2025-10-30 08:27:08,782 [ERROR] Error Handling client('127.0.0.1', 49967):'<' not supported between instances of 'int' and 'str'
+2025-10-30 08:29:02,553 [INFO] Recieving the File: test.txt from the client: 127.0.0.1
+2025-10-30 08:29:02,555 [ERROR] Error Handling client('127.0.0.1', 50009):'<' not supported between instances of 'int' and 'str'
+2025-10-30 08:29:21,229 [WARNING] Invalid header from ('127.0.0.1', 50015): UPLOAD test.txt

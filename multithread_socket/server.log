@@ -1,0 +1,52 @@
+2025-10-28 12:36:43,572 [INFO] Server is listening on 127.0.0.1:9999
+2025-10-28 12:38:39,613 [INFO] Recieved from 127.0.0.1:52666: hello lakshya
+2025-10-28 13:07:54,412 [INFO] Recieved from 127.0.0.1:52972: hello this is Srijan
+2025-10-28 13:08:06,435 [INFO] Recieved from 127.0.0.1:52972: hhshs
+2025-10-28 13:16:28,447 [INFO] Recieved from 127.0.0.1:52972: exit
+2025-10-28 13:16:34,180 [WARNING] Client 127.0.0.1:52972 Disconnected.
+2025-10-28 19:15:36,352 [WARNING] Client 127.0.0.1:52666 Disconnected.
+2025-10-28 19:16:10,410 [INFO] Server is listening on 127.0.0.1:9999
+2025-10-28 19:17:51,831 [INFO] Recieved from 127.0.0.1:57063: Heartbeat PING
+2025-10-28 19:17:54,836 [INFO] Recieved from 127.0.0.1:57063: Heartbeat PING
+2025-10-28 19:17:57,840 [INFO] Recieved from 127.0.0.1:57063: Heartbeat PING
+2025-10-28 19:17:59,011 [INFO] Recieved from 127.0.0.1:57068: Heartbeat PING
+2025-10-28 19:18:00,845 [INFO] Recieved from 127.0.0.1:57063: Heartbeat PING
+2025-10-28 19:18:02,017 [INFO] Recieved from 127.0.0.1:57068: Heartbeat PING
+2025-10-28 19:18:03,850 [INFO] Recieved from 127.0.0.1:57063: Heartbeat PING
+2025-10-28 19:18:05,023 [INFO] Recieved from 127.0.0.1:57068: Heartbeat PING
+2025-10-28 19:18:06,853 [INFO] Recieved from 127.0.0.1:57063: Heartbeat PING
+2025-10-28 19:18:08,026 [INFO] Recieved from 127.0.0.1:57068: Heartbeat PING
+2025-10-28 19:18:09,858 [INFO] Recieved from 127.0.0.1:57063: Heartbeat PING
+2025-10-28 19:18:11,032 [INFO] Recieved from 127.0.0.1:57068: Heartbeat PING
+2025-10-28 19:18:11,539 [WARNING] Client 127.0.0.1:57068 Disconnected.
+2025-10-28 19:18:12,860 [INFO] Recieved from 127.0.0.1:57063: Heartbeat PING
+2025-10-28 19:18:14,993 [WARNING] Client 127.0.0.1:57063 Disconnected.
+2025-10-28 19:19:37,367 [INFO] Recieved from 127.0.0.1:57097: Heartbeat PING
+2025-10-28 19:19:40,372 [INFO] Recieved from 127.0.0.1:57097: Heartbeat PING
+2025-10-28 19:19:43,376 [INFO] Recieved from 127.0.0.1:57097: Heartbeat PING
+2025-10-28 19:19:44,650 [INFO] Recieved from 127.0.0.1:57097: hello sirdsdsds
+2025-10-28 19:19:46,381 [INFO] Recieved from 127.0.0.1:57097: Heartbeat PING
+2025-10-28 19:19:48,140 [INFO] Recieved from 127.0.0.1:57097: knskdns
+2025-10-28 19:19:49,385 [INFO] Recieved from 127.0.0.1:57097: Heartbeat PING
+2025-10-28 19:19:52,391 [INFO] Recieved from 127.0.0.1:57097: Heartbeat PING
+2025-10-28 19:19:52,650 [WARNING] Client 127.0.0.1:57097 Disconnected.
+2025-10-28 19:49:10,910 [INFO] Server is listening on 127.0.0.1:9999
+2025-10-28 19:49:21,836 [INFO] Recieved from 127.0.0.1:57754: Heartbeat PING
+2025-10-28 19:49:24,837 [INFO] Recieved from 127.0.0.1:57754: Heartbeat PING
+2025-10-28 19:49:27,842 [INFO] Recieved from 127.0.0.1:57754: Heartbeat PING
+2025-10-28 19:49:30,846 [INFO] Recieved from 127.0.0.1:57754: Heartbeat PING
+2025-10-28 19:49:33,619 [WARNING] Client 127.0.0.1:57754 Disconnected.
+2025-10-28 19:49:51,042 [INFO] Recieved from 127.0.0.1:57766: Heartbeat PING
+2025-10-28 19:50:06,046 [INFO] Recieved from 127.0.0.1:57766: Heartbeat PING
+2025-10-28 19:50:21,051 [INFO] Recieved from 127.0.0.1:57766: Heartbeat PING
+2025-10-28 19:50:28,664 [INFO] Recieved from 127.0.0.1:57766: ls -a
+2025-10-28 19:50:36,058 [INFO] Recieved from 127.0.0.1:57766: Heartbeat PING
+2025-10-28 19:50:51,067 [INFO] Recieved from 127.0.0.1:57766: Heartbeat PING
+2025-10-28 19:50:58,057 [INFO] Recieved from 127.0.0.1:57766: touch 3.txt
+2025-10-28 19:51:06,090 [INFO] Recieved from 127.0.0.1:57766: Heartbeat PING
+2025-10-28 19:51:19,959 [INFO] Recieved from 127.0.0.1:57766: rm 3.txt
+2025-10-28 19:51:21,092 [INFO] Recieved from 127.0.0.1:57766: Heartbeat PING
+2025-10-28 19:51:27,340 [INFO] Recieved from 127.0.0.1:57766: touch 3.txt
+2025-10-28 19:51:34,802 [INFO] Recieved from 127.0.0.1:57766: rm 3.txt
+2025-10-28 19:51:36,098 [INFO] Recieved from 127.0.0.1:57766: Heartbeat PING
+2025-10-28 19:51:38,582 [WARNING] Client 127.0.0.1:57766 Disconnected.
