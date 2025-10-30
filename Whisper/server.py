@@ -21,10 +21,10 @@ logging.basicConfig(
 # Broadcast to all clients except the sender
 def broadcast(message, sender_socket=None):
     with clients_lock:
-        for sock in clients.values():
-            if sock != sender_socket:
+        for conn in clients.values():
+            if conn != sender_socket:
                 try:
-                    sock.sendall(message.encode())
+                    conn.sendall(message.encode())
                 except:
                     pass  # Ignore broken pipes
 
